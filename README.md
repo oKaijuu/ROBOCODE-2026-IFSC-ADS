@@ -33,7 +33,7 @@ O projeto começou com o **StationaryTracker**, utilizado como implementação i
 
 Além da programação dos robôs, o repositório aplica conceitos de **Git e GitHub** para registrar alterações, manter versões independentes, organizar experimentos e documentar a evolução do desenvolvimento.
 
-O projeto também faz parte das atividades acadêmicas de Introdução à Computação do IFSC – ADS.
+O projeto também faz parte das atividades acadêmicas de Introdução à Computação do IFSC - ADS.
 
 ## 2. Objetivos da atividade
 
