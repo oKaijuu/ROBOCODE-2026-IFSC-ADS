@@ -1,173 +1,72 @@
 <div align="center">
 
-<img src="https://media1.tenor.com/m/LzC8ISbABmoAAAAd/%EA%B8%B0%EB%AA%A8%EC%B0%8C.gif" width="100%" alt="Madara V3.1 animated banner" />
+<img src="https://media1.tenor.com/m/LzC8ISbABmoAAAAd/%EA%B8%B0%EB%AA%A8%EC%B0%8C.gif" width="100%" alt="Madara V3.1" />
 
 # ROBOCODE · IFSC ADS 2026
 
-### An evolving Robocode AI project
+### Desenvolvimento, evolução e controle de versão de robôs autônomos
 
-**One baseline. Four Madara versions. Continuous improvement.**
+**Um projeto de programação em Java desenvolvido no Robocode e organizado com Git e GitHub.**
 
-[![Java](https://img.shields.io/badge/Language-Java-cc3333?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Robocode](https://img.shields.io/badge/Platform-Robocode-6f42c1?style=for-the-badge)](https://robocode.sourceforge.io/)
-[![Versions](https://img.shields.io/badge/Madara-V1%20%7C%20V2%20%7C%20V3%20%7C%20V3.1-bb8f35?style=for-the-badge)](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/branches)
+[![Java](https://img.shields.io/badge/Linguagem-Java-cc3333?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Robocode](https://img.shields.io/badge/Plataforma-Robocode-6f42c1?style=for-the-badge)](https://robocode.sourceforge.io/)
+[![Git](https://img.shields.io/badge/Versionamento-Git-f05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![Versões](https://img.shields.io/badge/Madara-V1%20%7C%20V2%20%7C%20V3%20%7C%20V3.1-bb8f35?style=for-the-badge)](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/branches)
 
-**Language / Idioma:** [English](#english-version) · [Português](#versao-em-portugues)
+**Idioma / Language:** [Português](#versao-em-portugues) · [English](#english-version)
 
-[**Download Madara V3.1 (.jar)**](./TriStateRobots.MadaraV3_1_3.1.jar) · [**Robot lineup**](#-robot-lineup) · [**Branch map**](#-branch-map)
+[**Baixar Madara V3.1 (.jar)**](./TriStateRobots.MadaraV3_1_3.1.jar) · [Linha de robôs](#linha-de-robos) · [Estrutura Git](#estrutura-do-git)
 
 </div>
-
----
-
-<a id="english-version"></a>
-
-## English version
-
-### Project overview
-
-This project began with **StationaryTracker** and grew into the Madara series: **V1, V2, V3, and V3.1**. Each version explores how to improve aiming, movement, and survival in Robocode, while V3.1 refines V3's movement evaluation.
-
-Each version has its own branch for comparison. The `main` branch provides the **ready-to-use Madara V3.1 JAR**. The Java source and configuration remain available in the [`madara-v3.1`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1) development branch, while the original StationaryTracker has its own branch.
-
-### Download and install Madara V3.1
-
-**Official ready-to-use build:** [**`TriStateRobots.MadaraV3_1_3.1.jar` — Download JAR**](./TriStateRobots.MadaraV3_1_3.1.jar)
-
-This is the packaged version of Madara V3.1. It can be added to Robocode **without compiling the Java source**:
-
-1. Download the JAR from the link above.
-2. Copy it to your Robocode `robots` directory (for example, `D:\robocode\robots` on Windows or `~/robocode/robots` on Linux).
-3. Open or restart Robocode, refresh its robot list if needed, and select `TriStateRobots.MadaraV3_1` for a new battle.
-
-For the editable source and robot configuration, see the [`madara-v3.1` development branch](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1).
-
-## ⚔ Robot lineup
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://media1.tenor.com/m/EIUK28UjRqUAAAAC/china-artillery.gif" width="220" height="124" alt="StationaryTracker animation" />
-      <h3>StationaryTracker</h3>
-      <strong>Original baseline</strong>
-      <p>Starting point for performance comparisons and the project's first robot.</p>
-      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/stationary-tracker">Open branch ↗</a>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://media1.tenor.com/m/xwKNvNW00NEAAAAC/madara.gif" width="220" height="124" alt="Madara V1 animation" />
-      <h3>Madara V1</h3>
-      <strong>First generation</strong>
-      <p>The first Madara implementation, kept separate for direct comparison.</p>
-      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v1">Open branch ↗</a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://media1.tenor.com/m/xaurczvDhkwAAAAd/naruto-uchiha-madara.gif" width="220" height="124" alt="Madara V2 animation" />
-      <h3>Madara V2</h3>
-      <strong>Second generation</strong>
-      <p>A separate iteration for tracking changes from the V1 design.</p>
-      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v2">Open branch ↗</a>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://media1.tenor.com/m/EpgxcRD1ydsAAAAd/madara-uchiha.gif" width="220" height="124" alt="Madara V3 animation" />
-      <h3>Madara V3</h3>
-      <strong>Learning & experimentation</strong>
-      <p>Includes its configuration and persisted learning data.</p>
-      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3">Open branch ↗</a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="100%" align="center">
-      <img src="https://media1.tenor.com/m/LzC8ISbABmoAAAAd/%EA%B8%B0%EB%AA%A8%EC%B0%8C.gif" width="220" height="124" alt="Madara V3.1 animation" />
-      <h3>Madara V3.1</h3>
-      <strong>Structural optimization</strong>
-      <p>Refactors V3's movement evaluation to reduce redundant calculations while preserving combat scoring and learning-data compatibility.</p>
-      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1">Open branch ↗</a>
-    </td>
-    
-  </tr>
-</table>
-
-## 🗂 Branch map
-
-| Branch | Role | Contents |
-|---|---|---|
-| [`main`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/main) | Ready-to-use release | [`TriStateRobots.MadaraV3_1_3.1.jar`](./TriStateRobots.MadaraV3_1_3.1.jar) and this README |
-| [`stationary-tracker`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/stationary-tracker) | Baseline | Original robot source |
-| [`madara-v1`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v1) | Version 1 | `MadaraV1.java` and first-generation code |
-| [`madara-v2`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v2) | Version 2 | `MadaraV2.java` and second-generation code |
-| [`madara-v3`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3) | Version 3 | `MadaraV3.java`, properties, and learning data |
-| [`madara-v3.1`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1) | Version 3.1 | Development branch for `MadaraV3_1.java` and its configuration |
-| [`experiment/madara-v3-melee-movement`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/experiment/madara-v3-melee-movement) | Experiment | Movement experiments for multi-robot battles |
-
-<details>
-  <summary><strong>How to inspect a version</strong></summary>
-
-  1. Open the branch from the table above.
-  2. Review that version's Java source and any associated configuration or data files.
-  3. Run the selected robot in your Robocode environment.
-  4. Compare results under the same battle conditions to keep the evaluation meaningful.
-
-</details>
-
-<details>
-  <summary><strong>Repository conventions</strong></summary>
-
-  - Keep each Madara generation in its own branch.
-  - Use `StationaryTracker` as the original comparison baseline.
-  - Avoid committing generated `.class` files and temporary test robots.
-  - Preserve each version's required configuration and learning data with its source; keep V3 and V3.1 learning files separate.
-
-</details>
 
 ---
 
 <a id="versao-em-portugues"></a>
 
-## Versão em português
+# Versão em português
 
-### Visão geral
+## 1. Sobre o projeto
 
-O projeto começou com o **StationaryTracker** e evoluiu para a série Madara: **V1, V2, V3 e V3.1**. Cada versão experimenta maneiras de melhorar a mira, a movimentação e a sobrevivência no Robocode. A V3.1 refina a avaliação de movimento da V3.
+Este repositório reúne o desenvolvimento de robôs autônomos para o [Robocode](https://robocode.sourceforge.io/), ambiente de programação no qual tanques controlados por código Java competem em arenas de batalha.
 
-Cada versão tem sua própria branch para facilitar as comparações. A `main` disponibiliza o **JAR pronto para uso do Madara V3.1**. O código Java e o arquivo de configuração continuam na [branch `madara-v3.1`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1), enquanto o StationaryTracker original permanece em sua própria branch.
+O projeto começou com o **StationaryTracker**, utilizado como implementação inicial e referência de comparação. A partir dele, foram desenvolvidas diferentes gerações do **Madara**, identificadas como V1, V2, V3 e V3.1. Cada versão representa uma etapa de experimentação e aprimoramento das estratégias de combate, movimentação e tomada de decisão.
 
-### Baixar e instalar o Madara V3.1
+Além da programação dos robôs, o repositório aplica conceitos de **Git e GitHub** para registrar alterações, manter versões independentes, organizar experimentos e documentar a evolução do desenvolvimento.
 
-**Versão compilada pronta para uso:** [**`TriStateRobots.MadaraV3_1_3.1.jar` — Baixar JAR**](./TriStateRobots.MadaraV3_1_3.1.jar)
+O projeto também faz parte das atividades acadêmicas de Introdução à Computação do IFSC – ADS.
 
-Este é o pacote do Madara V3.1 para usar no Robocode **sem precisar compilar o código Java**:
+## 2. Objetivos da atividade
 
-1. Baixe o JAR pelo link acima.
-2. Coloque o arquivo na pasta `robots` do Robocode (por exemplo, `D:\robocode\robots` no Windows ou `~/robocode/robots` no Linux).
-3. Abra ou reinicie o Robocode, atualize a lista de robôs se necessário e selecione `TriStateRobots.MadaraV3_1` em uma nova batalha.
+- Desenvolver e testar robôs autônomos utilizando Java e a API do Robocode.
+- Aplicar conceitos de lógica de programação na construção de estratégias de combate.
+- Compreender o controle de versão e sua importância no desenvolvimento de software.
+- Utilizar repositórios, branches e commits para organizar a evolução do código.
+- Aplicar Pull Requests como mecanismo de revisão e integração de alterações.
+- Comparar implementações e preservar versões anteriores para consulta e experimentação.
 
-O código-fonte editável e a configuração ficam na [branch de desenvolvimento `madara-v3.1`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1).
+## 3. Desenvolvimento e evolução dos robôs
 
-## ⚔ Linha de robôs
+O desenvolvimento foi organizado em etapas. A implementação inicial serviu como referência, enquanto as versões seguintes permitiram experimentar mudanças de comportamento e estrutura sem perder o histórico das soluções anteriores.
+
+<a id="linha-de-robos"></a>
+
+### Linha de robôs
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://media1.tenor.com/m/EIUK28UjRqUAAAAC/china-artillery.gif" width="220" height="124" alt="Animação do StationaryTracker" />
+      <img src="https://media1.tenor.com/m/EIUK28UjRqUAAAAC/china-artillery.gif" width="220" height="124" alt="StationaryTracker" />
       <h3>StationaryTracker</h3>
-      <strong>Referência original</strong>
-      <p>Ponto de partida para comparações de desempenho e primeiro robô do projeto.</p>
-      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/stationary-tracker">Abrir branch ↗</a>
+      <strong>Implementação inicial</strong>
+      <p>Primeiro robô do projeto e referência para observar e comparar as versões seguintes.</p>
+      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/stationary-tracker">Consultar branch</a>
     </td>
     <td width="50%" align="center">
-      <img src="https://media1.tenor.com/m/xwKNvNW00NEAAAAC/madara.gif" width="220" height="124" alt="Animação do Madara V1" />
+      <img src="https://media1.tenor.com/m/xwKNvNW00NEAAAAC/madara.gif" width="220" height="124" alt="Madara V1" />
       <h3>Madara V1</h3>
       <strong>Primeira geração</strong>
-      <p>Primeira implementação do Madara, mantida separada para comparação direta.</p>
-      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v1">Abrir branch ↗</a>
+      <p>Primeira implementação da série Madara, mantida em uma branch própria.</p>
+      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v1">Consultar branch</a>
     </td>
   </tr>
 </table>
@@ -175,18 +74,18 @@ O código-fonte editável e a configuração ficam na [branch de desenvolvimento
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://media1.tenor.com/m/xaurczvDhkwAAAAd/naruto-uchiha-madara.gif" width="220" height="124" alt="Animação do Madara V2" />
+      <img src="https://media1.tenor.com/m/xaurczvDhkwAAAAd/naruto-uchiha-madara.gif" width="220" height="124" alt="Madara V2" />
       <h3>Madara V2</h3>
       <strong>Segunda geração</strong>
-      <p>Iteração separada para acompanhar as mudanças em relação ao projeto V1.</p>
-      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v2">Abrir branch ↗</a>
+      <p>Iteração posterior, separada para acompanhar e comparar as mudanças em relação à V1.</p>
+      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v2">Consultar branch</a>
     </td>
     <td width="50%" align="center">
-      <img src="https://media1.tenor.com/m/EpgxcRD1ydsAAAAd/madara-uchiha.gif" width="220" height="124" alt="Animação do Madara V3" />
+      <img src="https://media1.tenor.com/m/EpgxcRD1ydsAAAAd/madara-uchiha.gif" width="220" height="124" alt="Madara V3" />
       <h3>Madara V3</h3>
       <strong>Aprendizado e experimentação</strong>
-      <p>Inclui sua configuração e os dados de aprendizado persistidos.</p>
-      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3">Abrir branch ↗</a>
+      <p>Versão que incorpora mecanismos de aprendizado e mantém seus dados associados.</p>
+      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3">Consultar branch</a>
     </td>
   </tr>
 </table>
@@ -194,108 +93,275 @@ O código-fonte editável e a configuração ficam na [branch de desenvolvimento
 <table>
   <tr>
     <td width="100%" align="center">
-      <img src="https://media1.tenor.com/m/LzC8ISbABmoAAAAd/%EA%B8%B0%EB%AA%A8%EC%B0%8C.gif" width="220" height="124" alt="Animação do Madara V3.1" />
+      <img src="https://media1.tenor.com/m/LzC8ISbABmoAAAAd/%EA%B8%B0%EB%AA%A8%EC%B0%8C.gif" width="220" height="124" alt="Madara V3.1" />
       <h3>Madara V3.1</h3>
       <strong>Otimização estrutural</strong>
-      <p>Refatora a avaliação de movimento do V3 para reduzir cálculos redundantes, preservando a pontuação de combate e a compatibilidade dos dados de aprendizado.</p>
-      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1">Abrir branch ↗</a>
+      <p>Refatoração da avaliação de movimentação da V3 para reduzir cálculos redundantes, preservando a pontuação de combate e a compatibilidade dos dados de aprendizado.</p>
+      <a href="https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1">Consultar branch</a>
     </td>
-    
   </tr>
 </table>
 
-## 🗂 Mapa de branches
+### Experimento adicional
 
-| Branch | Função | Conteúdo |
+A branch <code>experiment/madara-v3-melee-movement</code> mantém uma linha experimental de movimentação para batalhas com múltiplos robôs. Ela permite testar alterações sem misturá-las diretamente às versões principais.
+
+### Versão compilada para uso
+
+<div align="center">
+
+## Madara V3.1 · Download
+
+[**TriStateRobots.MadaraV3_1_3.1.jar — Baixar arquivo JAR**](./TriStateRobots.MadaraV3_1_3.1.jar)
+
+</div>
+
+O arquivo JAR disponibilizado na <code>main</code> é a versão empacotada do Madara V3.1. Ele pode ser instalado diretamente no Robocode, sem necessidade de compilar o código-fonte.
+
+1. Baixe o arquivo JAR pelo link acima.
+2. Copie-o para a pasta <code>robots</code> da instalação do Robocode (por exemplo, <code>D:\robocode\robots</code> no Windows ou <code>~/robocode/robots</code> no Linux).
+3. Abra ou reinicie o Robocode e atualize a lista de robôs, se necessário.
+4. Selecione <code>TriStateRobots.MadaraV3_1</code> para iniciar uma batalha.
+
+O código-fonte editável e a configuração da versão estão na [branch <code>madara-v3.1</code>](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1).
+
+## 4. Estrutura do Git utilizada
+
+O Git foi utilizado para registrar a evolução do projeto e manter diferentes implementações organizadas. O GitHub hospeda o repositório remoto, permitindo consultar arquivos, histórico de alterações, branches e Pull Requests.
+
+### Repositório e organização
+
+O projeto está organizado em um repositório principal. A branch <code>main</code> concentra a documentação de entrada e o JAR pronto para uso. As implementações de desenvolvimento são mantidas em branches específicas, evitando que experimentos e versões anteriores sejam confundidos com o pacote principal.
+
+### Branches
+
+| Branch | Finalidade | Conteúdo |
 |---|---|---|
-| [`main`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/main) | Versão pronta para uso | [`TriStateRobots.MadaraV3_1_3.1.jar`](./TriStateRobots.MadaraV3_1_3.1.jar) e este README |
-| [`stationary-tracker`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/stationary-tracker) | Referência | Código-fonte original do robô |
-| [`madara-v1`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v1) | Versão 1 | `MadaraV1.java` e código da primeira geração |
-| [`madara-v2`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v2) | Versão 2 | `MadaraV2.java` e código da segunda geração |
-| [`madara-v3`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3) | Versão 3 | `MadaraV3.java`, propriedades e dados de aprendizado |
-| [`madara-v3.1`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1) | Versão 3.1 | Branch de desenvolvimento do `MadaraV3_1.java` e sua configuração |
-| [`experiment/madara-v3-melee-movement`](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/experiment/madara-v3-melee-movement) | Experimentos | Testes de movimentação em batalhas com vários robôs |
+| [main](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/main) | Referência principal e distribuição | README, documentação e JAR do Madara V3.1 |
+| [stationary-tracker](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/stationary-tracker) | Implementação inicial | Código do StationaryTracker |
+| [madara-v1](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v1) | Primeira versão | Código da V1 |
+| [madara-v2](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v2) | Segunda versão | Código da V2 |
+| [madara-v3](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3) | Terceira versão | Código e dados de aprendizado da V3 |
+| [madara-v3.1](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1) | Desenvolvimento da V3.1 | Código e configuração da V3.1 |
+| [experiment/madara-v3-melee-movement](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/experiment/madara-v3-melee-movement) | Experimentação | Testes de movimentação em batalhas com múltiplos robôs |
 
-<details>
-  <summary><strong>Como inspecionar uma versão</strong></summary>
+### Commits
 
-  1. Abra a branch desejada na tabela acima.
-  2. Examine o código Java da versão e os arquivos de configuração ou dados associados.
-  3. Execute o robô escolhido no seu ambiente Robocode.
-  4. Compare os resultados sob as mesmas condições de batalha para manter a avaliação consistente.
+Os commits registram alterações realizadas no repositório. Mensagens objetivas ajudam a identificar o propósito de cada mudança e tornam o histórico mais compreensível.
 
-</details>
+O histórico pode ser consultado diretamente na página de [commits do projeto](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/commits/main). Exemplos de alterações incluem a inclusão do JAR compilado e a atualização das instruções de instalação.
 
-<details>
-  <summary><strong>Convenções do repositório</strong></summary>
+### Pull Requests
 
-  - Mantenha cada geração do Madara em sua própria branch.
-  - Use o `StationaryTracker` como referência original de comparação.
-  - Evite enviar arquivos compilados `.class` e robôs de teste temporários.
-  - Preserve os arquivos de configuração e aprendizado de cada versão junto ao código-fonte; mantenha separados os dados de aprendizado do V3 e do V3.1.
+Pull Requests permitem apresentar alterações de uma branch para outra, revisar diferenças e organizar a integração do código. Neste repositório, foram abertas solicitações para apresentar as versões e organizar suas implementações em relação à <code>main</code>.
 
-</details>
+As solicitações podem ser consultadas na página de [Pull Requests](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/pulls). Uma Pull Request aberta não significa que as alterações já foram mescladas; seu estado deve ser verificado na própria página.
+
+### Convenções de organização
+
+- Manter cada geração do Madara em sua própria branch.
+- Preservar o StationaryTracker como referência inicial.
+- Evitar o envio de arquivos <code>.class</code> gerados e robôs temporários de teste.
+- Manter arquivos de configuração e dados necessários junto à versão correspondente.
+- Não compartilhar arquivos de aprendizado entre V3 e V3.1 durante a execução: cada versão mantém seu próprio diretório de dados.
+
+## 5. Resultados e aprendizados
+
+A atividade resultou em um repositório com diferentes gerações de robôs, histórico de alterações, branches específicas para desenvolvimento e experimentação, Pull Requests e uma versão compilada pronta para instalação.
+
+Durante o processo, foram aplicados conceitos de programação em Java, organização de código, controle de versão e documentação técnica. A separação das versões em branches permite consultar implementações anteriores e acompanhar a evolução sem depender de cópias manuais dos arquivos.
+
+A utilização de commits torna as mudanças rastreáveis. Já as Pull Requests oferecem um fluxo organizado para apresentar e avaliar alterações antes de uma possível integração.
+
+Entre os desafios técnicos do projeto estão manter a compatibilidade do robô com o ambiente Robocode, organizar arquivos de configuração e dados de aprendizado e disponibilizar uma versão compilada que possa ser executada sem recompilação.
+
+## 6. Conclusão
+
+O desenvolvimento do projeto permitiu aplicar conhecimentos de programação e controle de versão em uma atividade prática. A construção de diferentes robôs e a organização de suas implementações demonstram a importância de manter um histórico confiável, separar experimentos e documentar decisões técnicas.
+
+O uso combinado de Git e GitHub contribuiu para tornar o desenvolvimento mais organizado e rastreável. Esses recursos podem ser aplicados em projetos futuros, especialmente quando há necessidade de manter diferentes versões, revisar alterações e preservar a evolução do software.
+
+## 7. Anexos e documentação complementar
+
+Os materiais abaixo complementam a documentação e permitem verificar o desenvolvimento do projeto diretamente nas fontes:
+
+- [Código-fonte e versões do projeto](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/branches).
+- [Histórico de commits](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/commits/main).
+- [Pull Requests](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/pulls).
+- [Arquivo JAR do Madara V3.1](./TriStateRobots.MadaraV3_1_3.1.jar).
+- [Script de instalação Linux](./scripts/setup-robocode-linux.sh).
+
+Capturas de tela das batalhas, do histórico de commits e das Pull Requests podem ser adicionadas nesta seção como evidências visuais da execução e do uso das ferramentas.
+
+---
+
+## Instalação automática do Robocode no Linux
+
+O projeto inclui um instalador para preparar o ambiente e instalar os robôs. Ele foi pensado para ambientes Ubuntu/Debian de laboratório e não exige privilégios de administrador.
+
+### Instalação rápida
+
+Execute no terminal:
+
+~~~bash
+curl -fsSL https://raw.githubusercontent.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/main/scripts/setup-robocode-linux.sh -o /tmp/setup-robocode-linux.sh
+bash /tmp/setup-robocode-linux.sh
+~~~
+
+O script utiliza instalações existentes de Git, curl e Java. Ele não executa <code>apt</code>, <code>apt-get</code>, <code>sudo</code> ou gerenciadores de pacotes do sistema. Caso algum comando necessário não esteja disponível, a execução é interrompida com uma indicação do que precisa ser fornecido pelo administrador do ambiente.
+
+Por padrão, o Robocode é instalado em <code>~/robocode</code>. O instalador ajusta o lançador original <code>~/robocode/robocode.sh</code>, alterando <code>. ./set_java_options.sh</code> para <code>./set_java_options.sh</code>, e cria um atalho no menu de aplicativos que aponta diretamente para esse lançador. Não é criado um lançador alternativo em <code>~/.local/bin</code>.
+
+O instalador busca as branches do projeto e instala os arquivos-fonte do StationaryTracker e das versões Madara para desenvolvimento. Para uso direto da versão V3.1 sem compilação, utilize o [JAR disponibilizado acima](./TriStateRobots.MadaraV3_1_3.1.jar).
+
+### Compatibilidade dos dados de aprendizado da V3.1
+
+A V3.1 deriva da V3 e utiliza o mesmo nome e formato de arquivo de aprendizado. Durante a instalação, o arquivo de aprendizado da V3 é copiado para o diretório de dados próprio da V3.1 somente se o arquivo correspondente ainda não existir.
+
+- V3: <code>~/robocode/robots/TriStateRobots/MadaraV3.data/madara-v3-learning.dat</code>
+- V3.1: <code>~/robocode/robots/TriStateRobots/MadaraV3_1.data/madara-v3-learning.dat</code>
+
+Arquivos existentes não são sobrescritos. Assim, a V3.1 pode iniciar com o estado de aprendizado disponível da V3, mas cada versão mantém seu progresso separado durante a execução. Se o arquivo da V3 não estiver disponível no repositório, o instalador não realiza a cópia inicial.
+
+### Iniciar o Robocode
+
+Execute:
+
+~~~bash
+~/robocode/robocode.sh
+~~~
+
+Se a instalação estiver em outro diretório, substitua <code>~/robocode</code> pelo caminho correspondente. Caso o Robocode ainda não esteja instalado, escolha <code>~/robocode</code> como diretório de instalação no instalador gráfico.
+
+No Robocode, verifique se o diretório raiz dos robôs está configurado como:
+
+~~~text
+~/robocode/robots
+~~~
+
+Se os robôs não aparecerem, adicione esse diretório nas configurações de caminhos de robôs e reinicie o aplicativo.
+
+**Importante:** se o ambiente do laboratório apagar o diretório pessoal ao desligar, o instalador e os dados de aprendizado locais também serão removidos. Mantenha o comando de instalação disponível para executar novamente após uma redefinição.
+
+---
+
+<a id="english-version"></a>
+
+# English version
+
+[Voltar para português](#versao-em-portugues)
+
+## 1. Project overview
+
+This repository contains the development of autonomous robots for [Robocode](https://robocode.sourceforge.io/), a programming environment where Java-controlled tanks compete in battle arenas.
+
+The project started with **StationaryTracker**, the initial implementation and comparison baseline. Further development introduced the **Madara** series: V1, V2, V3, and V3.1. Each version represents a stage of experimentation and refinement in combat strategies, movement, and decision-making.
+
+The repository also applies **Git and GitHub** concepts to track changes, maintain independent versions, organize experiments, and document the development process.
+
+The project is also part of the academic activities for Introduction to Computing at IFSC – ADS.
+
+## 2. Activity objectives
+
+- Develop and test autonomous robots using Java and the Robocode API.
+- Apply programming logic to build combat strategies.
+- Understand version control and its role in software development.
+- Use repositories, branches, and commits to organize code evolution.
+- Apply Pull Requests to present, review, and integrate changes.
+- Compare implementations while preserving earlier versions for reference and experimentation.
+
+## 3. Development and robot evolution
+
+Development was organized into stages. The initial implementation provided a baseline, while subsequent versions enabled experiments with behavior and structure without losing the history of previous solutions.
+
+### Robot lineup
+
+| Robot | Purpose |
+|---|---|
+| StationaryTracker | Initial implementation and comparison baseline. |
+| Madara V1 | First generation of the Madara series. |
+| Madara V2 | Subsequent iteration, maintained separately for comparison. |
+| Madara V3 | Version incorporating learning mechanisms and associated data. |
+| Madara V3.1 | Structural refactoring of V3's movement evaluation to reduce redundant calculations while preserving combat scoring and learning-data compatibility. |
+
+An additional branch, <code>experiment/madara-v3-melee-movement</code>, contains movement experiments for multi-robot battles.
+
+### Packaged version
+
+The JAR available on <code>main</code> is the packaged Madara V3.1 build. It can be installed directly in Robocode without compiling the Java source.
+
+1. Download [<code>TriStateRobots.MadaraV3_1_3.1.jar</code>](./TriStateRobots.MadaraV3_1_3.1.jar).
+2. Copy it to the Robocode <code>robots</code> directory.
+3. Open or restart Robocode and refresh the robot list if necessary.
+4. Select <code>TriStateRobots.MadaraV3_1</code> to start a battle.
+
+Editable source code and configuration are available in the [<code>madara-v3.1</code> branch](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1).
+
+## 4. Git structure
+
+Git was used to track project changes and keep different implementations organized. GitHub hosts the remote repository and provides access to files, history, branches, and Pull Requests.
+
+### Branches
+
+| Branch | Purpose |
+|---|---|
+| [main](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/main) | Main reference, documentation, and packaged Madara V3.1 JAR. |
+| [stationary-tracker](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/stationary-tracker) | Initial StationaryTracker implementation. |
+| [madara-v1](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v1) | First Madara version. |
+| [madara-v2](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v2) | Second Madara version. |
+| [madara-v3](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3) | Third version and its learning data. |
+| [madara-v3.1](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/madara-v3.1) | V3.1 source and configuration. |
+| [experiment/madara-v3-melee-movement](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/tree/experiment/madara-v3-melee-movement) | Movement experiments for multi-robot battles. |
+
+### Commits
+
+Commits record repository changes. Clear messages help identify the purpose of each change and make the project history easier to understand.
+
+See the [project commit history](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/commits/main).
+
+### Pull Requests
+
+Pull Requests provide a way to present branch changes, review differences, and organize code integration. This repository contains requests for presenting versions and organizing their implementations in relation to <code>main</code>.
+
+See the [Pull Requests page](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/pulls). An open Pull Request does not mean its changes have already been merged; check its current state on GitHub.
+
+## 5. Results and learning outcomes
+
+The activity resulted in a repository containing multiple robot generations, a change history, dedicated development and experiment branches, Pull Requests, and a packaged version ready to install.
+
+The process applied Java programming, code organization, version control, and technical documentation. Keeping versions in separate branches makes earlier implementations available for reference and allows development to be tracked without relying on manual copies.
+
+Commits make changes traceable, while Pull Requests provide an organized workflow for presenting and evaluating changes before potential integration.
+
+Technical challenges include maintaining compatibility with the Robocode environment, organizing configuration and learning-data files, and providing a packaged build that can run without recompilation.
+
+## 6. Conclusion
+
+The project provided practical experience with programming and version control. Developing different robots and organizing their implementations demonstrated the importance of maintaining a reliable history, separating experiments, and documenting technical decisions.
+
+Using Git and GitHub together made development more organized and traceable. These practices can be applied to future projects that require version management, change review, and preservation of software evolution.
+
+## 7. Appendices and additional documentation
+
+- [Project source code and branches](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/branches).
+- [Commit history](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/commits/main).
+- [Pull Requests](https://github.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/pulls).
+- [Madara V3.1 JAR](./TriStateRobots.MadaraV3_1_3.1.jar).
+- [Linux installation script](./scripts/setup-robocode-linux.sh).
+
+Battle screenshots, commit examples, and Pull Request screenshots can be added here as visual evidence of execution and version-control practices.
 
 ---
 
 <div align="center">
 
-<img src="https://media1.tenor.com/m/kU3OB3wwHx8AAAAC/madara-naruto.gif" width="180" alt="Madara animated footer" />
+<img src="https://media1.tenor.com/m/kU3OB3wwHx8AAAAC/madara-naruto.gif" width="180" alt="Madara" />
 
-**Built through iteration. Evaluated in battle.**  
-**Construído por iteração. Avaliado em batalha.**
+**Construído por iteração. Avaliado em batalha.**  
+**Built through iteration. Evaluated in battle.**
 
 <sub>Robocode · IFSC ADS · 2026</sub>
 
-[Back to English](#english-version) · [Voltar ao português](#versao-em-portugues)
+[Voltar ao português](#versao-em-portugues) · [Back to English](#english-version) · [README anterior](./README-LEGACY.md)
 
 </div>
-
----
-
-## 🐧 Automatic Robocode setup on Linux
-
-Use the quick installer to restore the repository and install the project robots. It uses Robocode's original launcher at `~/robocode/robocode.sh` instead of creating a wrapper in `~/.local/bin`. It is designed for Ubuntu/Debian-based lab environments and does not require administrator privileges.
-
-### Quick install
-
-Run in a terminal:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/oKaijuu/ROBOCODE-2026-IFSC-ADS/main/scripts/setup-robocode-linux.sh -o /tmp/setup-robocode-linux.sh
-bash /tmp/setup-robocode-linux.sh
-```
-
-The script uses the existing Git, curl, and Java installations. It never runs `apt`, `apt-get`, `sudo`, or a system package manager. If a required command is missing, it stops and explains what needs to be provided by the lab administrator. It installs Robocode under `~/robocode` by default and automatically patches `~/robocode/robocode.sh`, changing `. ./set_java_options.sh` to `./set_java_options.sh`. The installer makes the original `robocode.sh` executable and points the desktop-menu shortcut directly to it; it does not create `~/.local/bin/robocode` or `~/.local/bin/robocode-project`.
-
-It fetches the project branches and installs **StationaryTracker, Madara V1, V2, V3, and V3.1** source files for development. For the packaged V3.1 version intended for direct use without compilation, download [`TriStateRobots.MadaraV3_1_3.1.jar`](./TriStateRobots.MadaraV3_1_3.1.jar) above.
-
-### V3.1 learning-data compatibility
-
-Madara V3.1 is based on V3 and uses the same learning-data filename and data format. During installation, the V3 learning file is copied into V3.1's own data directory only if the V3.1 file does not already exist. The two robots then keep their progress separate:
-
-- V3: `~/robocode/robots/TriStateRobots/MadaraV3.data/madara-v3-learning.dat`
-- V3.1: `~/robocode/robots/TriStateRobots/MadaraV3_1.data/madara-v3-learning.dat`
-
-Existing learning files are not overwritten. This lets V3.1 start from the available V3 learning state without making both versions write to the same file. If the V3 learning file is not available in the repository, the installer skips seeding it.
-
-### Launch Robocode
-
-The installer uses the original Robocode launcher and adds a **Robocode** application-menu shortcut that points directly to it. Launch Robocode with:
-
-```bash
-~/robocode/robocode.sh
-```
-
-If you installed Robocode in a different directory, replace `~/robocode` with that installation path. The launcher is patched before it is opened, and no wrapper launcher is created under `~/.local/bin`.
-
-Choose `~/robocode` as the installation directory in the graphical installer if Robocode is not already installed. In Robocode, make sure the robot root directory is set to:
-
-```
-~/robocode/robots
-```
-
-If the robots do not appear, add that directory in Robocode's robot path settings and restart the application.
-
-**Important:** if the lab environment deletes your entire home directory at shutdown, the installer and locally saved learning data will also be deleted. Keep the quick-install command accessible and rerun it after a reset.
-
